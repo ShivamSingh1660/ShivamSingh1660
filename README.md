@@ -57,6 +57,14 @@ I’m Shivam, a developer building web applications and software prototypes. My 
 ## GitHub Statistics
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivamSingh1660/ShivamSingh1660/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamSingh1660/ShivamSingh1660/output/github-contribution-grid-snake.svg" />
+    <img alt="ShivamSingh1660 GitHub Contribution Snake" src="https://raw.githubusercontent.com/ShivamSingh1660/ShivamSingh1660/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/ShivamSingh1660">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShivamSingh1660&amp;theme=tokyonight" alt="GitHub profile summary" width="90%" />
   </a>
@@ -72,7 +80,7 @@ I’m Shivam, a developer building web applications and software prototypes. My 
 
 ## Featured Projects
 
-### <a href="https://github.com/ShivamSingh1660/Smart-traffic-manegement-exasol">Smart Traffic Management — Nagpur</a>
+### <a href="https://github.com/ShivamSingh1660/Smart-traffic-management-exasol">Smart Traffic Management — Nagpur</a>
 
 Hackathon prototype for traffic-risk visualization and police deployment decision support. The documented system combines a React interface, FastAPI backend, Exasol data layer, and a scikit-learn risk model. Its README notes the project uses synthetic data.
 
